@@ -3,10 +3,10 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="../PR_12.1C++/PR_12.1C++.vcxproj" Id="b8226554-520a-4567-ad0a-319cc939f32c" />
-  <Project Path="../PR_12.2/PR_12.2.vcxproj" Id="10f18b46-36ff-4f78-a873-8955f28954d8" />
-  <Project Path="../UnitTest12_1_C/UnitTest12_1_C.vcxproj" />
-  <Project Path="../UnitTest12_1_CPP/UnitTest12_1_CPP.vcxproj" />
-  <Project Path="../UnitTest12_2/UnitTest12_2.vcxproj" />
+  <Project Path="PR_12.1C++/PR_12.1C++.vcxproj" Id="b8226554-520a-4567-ad0a-319cc939f32c" />
+  <Project Path="PR_12.2/PR_12.2.vcxproj" Id="10f18b46-36ff-4f78-a873-8955f28954d8" />
+  <Project Path="UnitTest12_1_C/UnitTest12_1_C.vcxproj" />
+  <Project Path="UnitTest12_1_CPP/UnitTest12_1_CPP.vcxproj" />
+  <Project Path="UnitTest12_2/UnitTest12_2.vcxproj" />
   <Project Path="PR_12.vcxproj" Id="93ffabc1-6044-4e5e-a131-f8151a1740f8" />
 </Solution>
